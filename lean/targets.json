@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211534-9473-InfinitelyManyDecimalRepunitPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f3d4641c1105002c4979b937df668cd59ab28451c097cf3161b3275689c31a55",
+      "source": {
+        "revision": "e0d46f3f62632307f60a60ebc24a4a94048a7754",
+        "path": "README.md",
+        "sha256": "43a3fc74ad314fced9cbf7b8f181f4e4aa821eb6c442f87130659754f51e29b8",
+        "authors": [
+          "Bernard Schott"
+        ],
+        "locator": "Bernard Schott, Quadrature 76 (2010), Section V.1, p. 33, opening sentence, decimal-base case.",
+        "prior_credit": "Bernard Schott states the decimal-base conjecture in Quadrature in 2010. The first proposer and proposal date are unverified. Chris Caldwell also records the conjecture. Albert H. Beiler coined the term repunit. See Andreas Enge’s certificate report for the large certified decimal example."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $R_n$ be the integer with exactly $n$ decimal digits, all equal to $1$. Equivalently,\n$$R_n=\\sum_{i=0}^{n-1}10^i=\\frac{10^n-1}{9}.$$\nAre there infinitely many prime numbers of the form $R_n$?",
+          "title": "Infinitude of Decimal Repunit Primes",
+          "value": "The base-ten infinitude statement gives a common target for a proof or disproof and puts the certified examples in context."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $R_n$ 为恰有 $n$ 个十进制数位且每一位都等于 $1$ 的整数。等价地，\n$$R_n=\\sum_{i=0}^{n-1}10^i=\\frac{10^n-1}{9}.$$\n这样的 $R_n$ 中是否有无穷多个素数？",
+          "title": "十进制全 1 素数的无限性",
+          "value": "固定十进制的无限性目标，使证明和否证都能回答同一原问，也能说明已验证的全 1 素数覆盖了哪些长度。"
+        }
+      }
+    }
+  }
 }
